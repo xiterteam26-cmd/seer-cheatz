@@ -1,0 +1,51 @@
+{
+  "module": "",
+  "patches": [
+    {
+      "id": "no_recoil",
+      "title": "No Recoil",
+      "subtitle": "float 0.0",
+      "type": "float",
+      "chain": ["0x0", "0x18", "0x2C"],
+      "on": 0.0,
+      "off": "original",
+      "freeze": true,
+      "show": true
+    },
+    {
+      "id": "no_spread",
+      "title": "No Spread",
+      "subtitle": "float 0.0",
+      "type": "float",
+      "chain": ["0x0", "0x18", "0x30"],
+      "on": 0.0,
+      "off": "original",
+      "freeze": true,
+      "show": true
+    },
+    {
+      "id": "speed_hack",
+      "title": "Speed x1.8",
+      "subtitle": "float 1.8",
+      "type": "float",
+      "chain": ["0x0", "0x20", "0x44"],
+      "on": 1.8,
+      "off": "original",
+      "freeze": true,
+      "show": true
+    },
+    {
+      "id": "custom_sig_patch",
+      "title": "Signature patch",
+      "subtitle": "48 8B ?? 05 ?? ?? ?? ?? -> ret",
+      "type": "bytes",
+      "signature": "48 8B ?? 05 ?? ?? ?? ??",
+      "sig_offset": 0,
+      "chain": ["0x0"],
+      "on": "C0 03 5F D6",
+      "off": "original",
+      "freeze": false,
+      "show": true
+    }
+  ]
+}

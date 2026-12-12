@@ -1,0 +1,9 @@
+Package: com.zaka.ffmenu
+Name: SEER CHEATz
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Runtime memory patcher with a floating in-game menu for Free Fire (iOS). Patch slots and offsets are config-driven.
+Maintainer: Zaka
+Author: Zaka
+Section: Tweaks
+Depends: firmware (>= 14.0)
